@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "total": 107,
+    "killed": 95,
+    "survived": 12,
+    "mutation_score": 88.8
+  },
+  "survived": {
+    "billing/calculator.py": [
+      "24",
+      "28",
+      "35-36",
+      "44-45",
+      "54-55",
+      "60",
+      "67",
+      "103-104"
+    ]
+  }
+}
